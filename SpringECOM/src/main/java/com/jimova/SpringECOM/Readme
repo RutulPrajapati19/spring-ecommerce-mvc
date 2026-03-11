@@ -1,0 +1,87 @@
+
+
+Project Using SpringBoot Web MVC
+
+   SringEcommarce Web for shoping ...
+
+
+created 2 controller to handle request
+
+put them in Controller package
+
+
+1.HelloController
+ -> for /hello request on server
+      >http://localhost:8080/hello
+        -> when check it on postman uper server with get request then w'll get Welcome
+
+ 2.ProductsController
+  -> for http://localhost:8080/api/products
+        -> when check it on postman uper server with get request then w'll get All Products
+
+
+Created product model and table
+   -> created product class in model package
+   -> added application properties for postgresql connection
+   -> run app -> postgresql table created successfulyy -> database connected
+
+
+created service and repo
+   -> service created for methods and field that are connected with repo which is a database
+   -> service has a method called getAllproducts to get all products from database which is in postgresql that is fetched with methods from service and repository
+   -> repo and service is connected with each via autowired
+   -> database connected to the fronted
+   -> add methods in ProductController for fetching data
+   -> cross origin added to the controller for connecting data to the fronted on any port
+   -> also fecthed data in ppostman also
+
+
+ResponseEntity
+  -> for successfully request like 200 ok, 404 not found etc
+
+
+Fetch product by id
+
+ -> created getProductById for for fetching product on fronted by clicking each id content iphone etc
+ -> Also we can achieved it using postman by fetching each perticular id
+
+
+Add product with image
+
+  -> put request as a postrequest for product adding in controller
+  -> set data , name and typr in product(mdoel)
+  -> post product with image file and text on postman for testing
+  -> verified through postgresql
+  -> got image details in postgresql verified
+
+Fetch product
+
+  -> fetch product on fronted using addorupdate method in service
+  -> easily product uploaded on frontend
+  -> tested throungh postman also
+  -> put text data and image file on postman so it gives text data and gave image data as well
+
+
+update and delete product
+  -> update and delete method created in service for update image or delete product
+
+
+Dto created
+  -> created 4 dto.  DTO = Data Transfer Object
+  -> A DTO is a simple Java class used to transfer data between layers (Controller → Service → Repository → Client).
+  -> DTO is a class used to transfer data between client and server. It is used to hide entity data, improve security, and control API response.
+
+created models for orders
+  -> created order class
+  -> created orderItem class
+
+created controller for order
+  -> created order controller
+
+created services for order
+   -> placing order services
+   -> Get all orders for details
+
+successfuly completed ...
+
+
